@@ -1,0 +1,3 @@
+fordítás: gcc -Wall -Wextra main.c elemek.c dicslista.c segitseg.c -o milliomos
+
+futtatás: ./milliomos
